@@ -1,0 +1,29 @@
+[
+  {"id":"C001","intitule":"Algorithmique","volume_horaire":4,"groupe":"L1","type":"tronc_commun"},
+  {"id":"C002","intitule":"Base de données","volume_horaire":4,"groupe":"L1","type":"tronc_commun"},
+  {"id":"C003","intitule":"Programmation C","volume_horaire":4,"groupe":"L1","type":"tronc_commun"},
+  {"id":"C004","intitule":"Mathématiques","volume_horaire":4,"groupe":"L1","type":"tronc_commun"},
+
+  {"id":"C005","intitule":"Programmation Web","volume_horaire":4,"groupe":"L2","type":"tronc_commun"},
+  {"id":"C006","intitule":"Réseaux","volume_horaire":4,"groupe":"L2","type":"tronc_commun"},
+  {"id":"C007","intitule":"Linux","volume_horaire":4,"groupe":"L2","type":"tronc_commun"},
+  {"id":"C008","intitule":"Structures de données","volume_horaire":4,"groupe":"L2","type":"tronc_commun"},
+
+  {"id":"C009","intitule":"Cybersécurité","volume_horaire":4,"groupe":"L3-SEC","type":"option"},
+  {"id":"C010","intitule":"Cryptographie","volume_horaire":4,"groupe":"L3-SEC","type":"option"},
+  {"id":"C011","intitule":"Audit SI","volume_horaire":4,"groupe":"L3-SEC","type":"option"},
+
+  {"id":"C012","intitule":"UML","volume_horaire":4,"groupe":"L3-GL","type":"option"},
+  {"id":"C013","intitule":"Architecture Logicielle","volume_horaire":4,"groupe":"L3-GL","type":"option"},
+  {"id":"C014","intitule":"Tests logiciels","volume_horaire":4,"groupe":"L3-GL","type":"option"},
+
+  {"id":"C015","intitule":"Machine Learning","volume_horaire":4,"groupe":"L3-DS","type":"option"},
+  {"id":"C016","intitule":"Deep Learning","volume_horaire":4,"groupe":"L3-DS","type":"option"},
+  {"id":"C017","intitule":"Big Data","volume_horaire":4,"groupe":"L3-DS","type":"option"},
+
+  {"id":"C018","intitule":"Pentesting","volume_horaire":4,"groupe":"L4-SEC","type":"option"},
+  {"id":"C019","intitule":"Cloud Security","volume_horaire":4,"groupe":"L4-SEC","type":"option"},
+
+  {"id":"C020","intitule":"DevOps","volume_horaire":4,"groupe":"L4-GL","type":"option"},
+  {"id":"C021","intitule":"Microservices","volume_horaire":4,"groupe":"L4-GL","type":"option"}
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "L3-SEC",
+    "libelle": "Sécurité Informatique",
+    "promotion": "L3",
+    "effectif": 30
+  },
+  {
+    "id": "L3-GL",
+    "libelle": "Génie Logiciel",
+    "promotion": "L3",
+    "effectif": 35
+  },
+  {
+    "id": "L3-DS",
+    "libelle": "Data Science",
+    "promotion": "L3",
+    "effectif": 25
+  },
+  {
+    "id": "L4-SEC",
+    "libelle": "Sécurité Informatique",
+    "promotion": "L4",
+    "effectif": 25
+  },
+  {
+    "id": "L4-GL",
+    "libelle": "Génie Logiciel",
+    "promotion": "L4",
+    "effectif": 30
+  }
+]

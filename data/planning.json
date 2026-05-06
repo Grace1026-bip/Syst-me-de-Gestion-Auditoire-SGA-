@@ -1,0 +1,52 @@
+[
+    {
+        "jour": "Lundi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "salle": "AUD-L1",
+        "cours_id": "C001",
+        "cours": "Base de données",
+        "groupe": "L1",
+        "effectif": 230
+    },
+    {
+        "jour": "Lundi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "salle": "AUD-L2",
+        "cours_id": "C002",
+        "cours": "Programmation Web",
+        "groupe": "L2",
+        "effectif": 180
+    },
+    {
+        "jour": "Lundi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "salle": "SALLE-MGT",
+        "cours_id": "C003",
+        "cours": "Cybersécurité",
+        "groupe": "L3-SEC",
+        "effectif": 30
+    },
+    {
+        "jour": "Lundi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "salle": "SALLE-MACH",
+        "cours_id": "C004",
+        "cours": "Machine Learning",
+        "groupe": "L3-DS",
+        "effectif": 25
+    },
+    {
+        "jour": "Lundi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "salle": "AUD-L4",
+        "cours_id": "C005",
+        "cours": "Architecture Logicielle",
+        "groupe": "L4-GL",
+        "effectif": 30
+    }
+]
